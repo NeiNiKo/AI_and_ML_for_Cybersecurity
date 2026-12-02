@@ -1,0 +1,49 @@
+﻿Model,Task,Scenario,Score,Evaluation,Quality points
+qwen3-vl:4b,Chat,Subnet calculation,1,Partially correct,0.5000
+qwen3-vl:4b,Chat,Direct communication,-1,No response,0.0000
+qwen3-vl:4b,Chat,First three hosts,-1,No response,0.0000
+qwen3-vl:4b,Chat,Suspicious activity,-1,No response,0.0000
+qwen3-vl:4b,Chat,Security log details,2,Correct,1.0000
+qwen3-vl:4b,Chat,Defensive measures,2,Correct,1.0000
+qwen3-vl:4b,Generate,IDS and IPS explanation,2,Correct,1.0000
+qwen3-vl:4b,Generate,Incident report,1,Partially correct,0.5000
+qwen3-vl:4b,Generate,Python IPv4 validation,-1,No response,0.0000
+qwen3-vl:4b,Multimodal,Network topology,1,Partially correct,0.5000
+qwen3-vl:4b,Multimodal,TLS scan,-1,No response,0.0000
+qwen3-vl:4b,Multimodal,Performance chart,2,Correct,1.0000
+qwen3-vl:8b,Chat,Subnet calculation,-1,No response,0.0000
+qwen3-vl:8b,Chat,Direct communication,-1,No response,0.0000
+qwen3-vl:8b,Chat,First three hosts,-1,No response,0.0000
+qwen3-vl:8b,Chat,Suspicious activity,1,Partially correct,0.5000
+qwen3-vl:8b,Chat,Security log details,1,Partially correct,0.5000
+qwen3-vl:8b,Chat,Defensive measures,1,Partially correct,0.5000
+qwen3-vl:8b,Generate,IDS and IPS explanation,1,Partially correct,0.5000
+qwen3-vl:8b,Generate,Incident report,1,Partially correct,0.5000
+qwen3-vl:8b,Generate,Python IPv4 validation,-1,No response,0.0000
+qwen3-vl:8b,Multimodal,Network topology,2,Correct,1.0000
+qwen3-vl:8b,Multimodal,TLS scan,2,Correct,1.0000
+qwen3-vl:8b,Multimodal,Performance chart,2,Correct,1.0000
+gemma4:e4b,Chat,Subnet calculation,2,Correct,1.0000
+gemma4:e4b,Chat,Direct communication,1,Partially correct,0.5000
+gemma4:e4b,Chat,First three hosts,2,Correct,1.0000
+gemma4:e4b,Chat,Suspicious activity,1,Partially correct,0.5000
+gemma4:e4b,Chat,Security log details,2,Correct,1.0000
+gemma4:e4b,Chat,Defensive measures,1,Partially correct,0.5000
+gemma4:e4b,Generate,IDS and IPS explanation,2,Correct,1.0000
+gemma4:e4b,Generate,Incident report,2,Correct,1.0000
+gemma4:e4b,Generate,Python IPv4 validation,1,Partially correct,0.5000
+gemma4:e4b,Multimodal,Network topology,1,Partially correct,0.5000
+gemma4:e4b,Multimodal,TLS scan,1,Partially correct,0.5000
+gemma4:e4b,Multimodal,Performance chart,2,Correct,1.0000
+qwen3-vl:30b,Chat,Subnet calculation,1,Partially correct,0.5000
+qwen3-vl:30b,Chat,Direct communication,2,Correct,1.0000
+qwen3-vl:30b,Chat,First three hosts,2,Correct,1.0000
+qwen3-vl:30b,Chat,Suspicious activity,0,Incorrect,0.0000
+qwen3-vl:30b,Chat,Security log details,1,Partially correct,0.5000
+qwen3-vl:30b,Chat,Defensive measures,1,Partially correct,0.5000
+qwen3-vl:30b,Generate,IDS and IPS explanation,2,Correct,1.0000
+qwen3-vl:30b,Generate,Incident report,1,Partially correct,0.5000
+qwen3-vl:30b,Generate,Python IPv4 validation,-1,No response,0.0000
+qwen3-vl:30b,Multimodal,Network topology,2,Correct,1.0000
+qwen3-vl:30b,Multimodal,TLS scan,1,Partially correct,0.5000
+qwen3-vl:30b,Multimodal,Performance chart,2,Correct,1.0000

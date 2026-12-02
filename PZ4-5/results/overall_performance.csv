@@ -1,0 +1,5 @@
+﻿Model,Total requests,Mean input tokens,Mean generated tokens,Mean total tokens,Total generated tokens,Mean response words,Mean tokens per second,Mean generation time (s),Mean execution time (s),Total execution time (s)
+qwen3-vl:4b,12,479.0833,1467.3333,1946.4167,17608,81.6667,78.9946,18.9967,21.6442,259.7301
+qwen3-vl:8b,12,520.5833,1208.7500,1729.3333,14505,117.5000,49.3512,24.5060,28.2580,339.0964
+gemma4:e4b,12,457.9167,297.0000,754.9167,3564,143.9167,92.6170,3.4591,7.5243,90.2914
+qwen3-vl:30b,12,617.0833,960.6667,1577.7500,11528,126.1667,19.8364,48.9083,76.2402,914.8819

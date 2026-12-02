@@ -1,0 +1,4 @@
+﻿,Correct values,Incorrect values,Accuracy (%)
+CPU,8,0,100.0000
+GPU,7,1,87.5000
+GPU + Thinking,8,0,100.0000

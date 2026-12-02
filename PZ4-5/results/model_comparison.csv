@@ -1,0 +1,5 @@
+﻿Model,Quality score (%),Correct response rate (%),Completion rate (%),Mean tokens per second,Mean generated tokens,Mean execution time (s)
+qwen3-vl:4b,45.8333,33.3333,41.6667,78.9946,1467.3333,21.6442
+qwen3-vl:8b,45.8333,25.0000,50.0000,49.3512,1208.7500,28.2580
+gemma4:e4b,75.0000,50.0000,100.0000,92.6170,297.0000,7.5243
+qwen3-vl:30b,62.5000,41.6667,83.3333,19.8364,960.6667,76.2402

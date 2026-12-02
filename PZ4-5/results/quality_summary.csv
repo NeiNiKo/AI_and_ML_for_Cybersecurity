@@ -1,0 +1,5 @@
+﻿Model,Correct,Partially correct,Incorrect,No response,Total responses,Correct response rate (%),Quality score (%)
+qwen3-vl:4b,4,3,0,5,12,33.3333,45.8333
+qwen3-vl:8b,3,5,0,4,12,25.0000,45.8333
+gemma4:e4b,6,6,0,0,12,50.0000,75.0000
+qwen3-vl:30b,5,5,1,1,12,41.6667,62.5000

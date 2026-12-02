@@ -1,0 +1,4 @@
+﻿Configuration,Mean Input tokens,Mean Generated tokens,Mean Total tokens,Mean Response words,Mean Thinking characters,Mean Load time (s),Mean Prompt processing time (s),Mean Generation time (s),Mean Tokens per second,Mean Total time (s)
+CPU,171.0000,899.0000,1070.0000,352.0000,0.0000,16.7444,2.0928,50.9900,17.7885,69.8598
+GPU,171.0000,862.0000,1033.0000,353.0000,0.0000,14.1877,0.3022,10.4557,82.4798,24.9518
+GPU + Thinking,173.0000,1838.0000,2011.0000,337.0000,2329.0000,11.7459,0.2673,21.2296,86.5780,33.2489
